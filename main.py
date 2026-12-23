@@ -1,16 +1,17 @@
 #!/usr/bin/env python3
 """Empty Mug, 3 PM: one text message, at most 160 characters.
 
-The mug has been empty on the desk since 11:03. Greg is eating soup
-from the backup mug. The mug has opinions about this.
+The mug has been empty on the desk since 11:03, which means it sat
+through the whole call with Dana. It heard what was said about the
+report. Coffee buys its silence.
 """
 
 import os
 
 TEXT = (
-    "3pm, empty on your desk since 11:03, and greg's eating soup "
-    "from your backup mug, making eye contact with me. "
-    "refill me with coffee. i can take him"
+    "3pm. your mug, empty on your desk since 11:03. "
+    "i heard you tell dana the report was 'basically done'. "
+    "refill me with coffee and i forget everything"
 )
 
 
